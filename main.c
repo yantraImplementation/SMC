@@ -35,7 +35,7 @@ int main() {
     }
 
     // Connect to CNC
-    ret = cnc_allclibhndl3("192.168.2.110", 8193, 10, &h);
+    ret = cnc_allclibhndl3("192.168.0.56", 8193, 10, &h);
     if (ret != EW_OK) {
         printf("Connection failed: %d\n", ret);
         return ret;
