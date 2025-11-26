@@ -54,7 +54,7 @@ int main() {
     // printf("Status: %s\n", (prog_info.status == 0) ? "Stopped" : "Running");
 
     // Download and print the program line by line
-    download_program(h, 1000 );
+    download_program(h, 345 );
 
     example(h);
 
